@@ -1,1 +1,1 @@
-Welcome to the pyCross wiki!
+# Welcome to the pyCross wiki!
